@@ -2,7 +2,7 @@
 
 ## About Us
 
-Setup.Repair LLC is a leading provider of [services your company provides]. Since our inception in [year], we have been committed to [company mission].
+Setup.Repair LLC is a leading provider of software consulting. Since our inception in 1994, we have been committed to providing exemplary service.
 
 ## Our Services
 
@@ -16,7 +16,7 @@ We specialize in:
 
 ## Getting Started
 
-To get started with our services, [provide a step-by-step guide on how to avail of your services]
+To get started with our services, please email support@setup.repair or visit https://setup.repair
 
 ## Code of Conduct
 
